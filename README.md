@@ -40,6 +40,7 @@ Version 1.4.0 has driver [Mesa PanVK 27.0.0](https://github.com/zenithblue-oss/p
 | Mali generation | GPU | Driver build |
 |---|---|---|
 | v9 | Mali-G57 | the one in this release |
+| v10 | Mali-G610, [tested by a user](https://github.com/zenithblue-oss/panvk-kbase-android/issues/84) | the one in this release |
 | v7, v12, v13, v14 | Mali-G52, Immortalis-G720, Immortalis-G925, Mali-G1-Ultra | `git-34a57998b5`, the same code apart from default settings |
 | v10, v11 | Mali-G710, Mali-G615 | earlier 27.0.0 builds |
 
